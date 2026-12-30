@@ -1,3 +1,5 @@
+<p align="center"><img src="https://github.com/faceless59art.png" alt="faceless59.art logo — black text with an orange underline on an off-white circle" width="220"></p>
+
 # faceless59.art
 
 Bismillah.
@@ -10,7 +12,7 @@ THEY GAVE ME A NUMBER.
 
 I PAINT TO STAY FREE.
 
-Numbered original paintings, certificate, orange dot signature.
+Numbered original paintings, certificate, and the faceless59.art logo with its orange underline.
 
 ## Links
 
