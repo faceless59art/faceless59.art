@@ -26,3 +26,6 @@ Numbered original paintings, certificate, and the faceless59.art logo with its o
 ## Story
 
 [Read the story](STORY.md)
+- [Pinterest](https://hu.pinterest.com/faceless59art/)
+
+**Numbered original. Certificate included. NFT twin. Never repeated. Join the waitlist: [linktr.ee/faceless59.art](https://linktr.ee/faceless59.art)**
