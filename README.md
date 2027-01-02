@@ -1,21 +1,18 @@
-<p align="center"><img src="https://github.com/faceless59art.png" alt="faceless59.art logo — black text with an orange underline on an off-white circle" width="220"></p>
+<p align="center"><img src="https://github.com/faceless59art.png" alt="faceless59.art logo — black text with orange underline" width="220"></p>
 
 # faceless59.art
 
-Bismillah.
+**THEY TOOK MY FACE. THEY TOOK MY NAME. THEY GAVE ME A NUMBER.**
 
-THEY TOOK MY FACE.
-THEY TOOK MY NAME.
-THEY GAVE ME A NUMBER.
+**I PAINT TO STAY FREE.**
 
-59 books. 5 prisons. 2 countries. 12 months inside. Now house arrest.
+For 12 months, no one sees my face. Every painting is numbered, never repeated, and made in public.
 
-I PAINT TO STAY FREE.
+This repository holds the public story and official links for faceless59.art — numbered original paintings, Certificate of Authenticity (CoA), and the logo with orange underline.
 
-Numbered original paintings, certificate, and the faceless59.art logo with its orange underline.
+## Official links
 
-## Links
-
+- [Website](https://faceless59.art/)
 - [Instagram](https://www.instagram.com/faceless59.art/)
 - [Threads](https://www.threads.com/@faceless59.art)
 - [X](https://x.com/faceless59art)
@@ -28,4 +25,4 @@ Numbered original paintings, certificate, and the faceless59.art logo with its o
 [Read the story](STORY.md)
 - [Pinterest](https://hu.pinterest.com/faceless59art/)
 
-**Numbered original. Certificate included. NFT twin. Never repeated. Join the waitlist: [linktr.ee/faceless59.art](https://linktr.ee/faceless59.art)**
+**Numbered original. Certificate of Authenticity (CoA) included. NFT twin. Never repeated. Join the waitlist: [linktr.ee/faceless59.art](https://linktr.ee/faceless59.art)**
