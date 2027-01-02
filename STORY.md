@@ -56,9 +56,9 @@ You do not need to know who I am to know what this is. Look at the work. Look at
 
 ## The orange dot
 
-Every painting is a numbered original, supplied with a certificate and signed with an orange dot.
+Every painting is a numbered original, supplied with a Certificate of Authenticity (CoA) and signed with an orange dot.
 
-The orange dot is the signature: small, bright, and impossible to mistake for a name. It says the work is mine without giving away the man behind it. The number says it belongs to a series built one honest piece at a time. The certificate says it was made, recorded, and released with care.
+The orange dot is the signature: small, bright, and impossible to mistake for a name. It says the work is mine without giving away the man behind it. The number says it belongs to a series built one honest piece at a time. The Certificate of Authenticity (CoA) says it was made, recorded, and released with care.
 
 Together they turn each canvas into a document of the journey — not of where I have been, but of what I am building now.
 
